@@ -1,0 +1,6 @@
+{
+  "name": "RUET CoPilot",
+  "description": "Study companion for RUET students to upload course slides, ask questions with slide citations, take interactive quizzes, track weak topics, and view course deadlines timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
